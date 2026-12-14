@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why a Vendor Promise and a Vendor Obligation Look the Same Until It Snows | Tom Rosensteel</title>
+<meta name="description" content="Tom Rosensteel, General Manager of Twin City Outdoor Services, on reading a commercial snow contract in the Twin Cities: why the fine print rather than the promise determines service during a storm, what trigger depth, response window and pass frequency each commit a vendor to, how to tell a vendor promise from a vendor obligation before the next storm, and why the terms belong in plain language.">
+<meta name="author" content="Tom Rosensteel">
+<link rel="canonical" href="https://tomrosensteel.co/insights/promise-or-obligation">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tom Rosensteel">
+<meta property="og:title" content="Why a Vendor Promise and a Vendor Obligation Look the Same Until It Snows | Tom Rosensteel">
+<meta property="og:description" content="Tom Rosensteel, General Manager of Twin City Outdoor Services, on reading a commercial snow contract in the Twin Cities: why the fine print rather than the promise determines service during a storm, what trigger depth, response window and pass frequency each commit a vendor to, how to tell a vendor promise from a vendor obligation before the next storm, and why the terms belong in plain language.">
+<meta property="og:image" content="https://tomrosensteel.co/tom-rosensteel.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+ --navy:#0E2A3F; --navy2:#14588C; --blue:#1A6BA8; --gold:#C89B3C; --sand:#E8D4A8;
+ --ink:#101820; --body:#414B55; --muted:#7A848E; --line:#E2E5E9; --bg:#FFFFFF; --alt:#F3F6F8;
+ --sans:'Onest',-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif;
+ --serif:'Lora',Georgia,'Times New Roman',serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font:400 17px/1.75 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:var(--navy2);text-decoration:none}
+a:hover{color:var(--gold)}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.narrow{max-width:760px;margin:0 auto}
+h1,h2,h3,h4,.sans{font-family:var(--sans);color:var(--ink);font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:22px;letter-spacing:-.015em}
+p{margin:0 0 20px}
+.eyebrow{font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.eyebrow.blue{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--sans);font-weight:700;font-size:14.5px;letter-spacing:.02em;padding:15px 28px;border-radius:2px;background:var(--navy2);color:#fff;transition:.25s;border:1px solid var(--navy2)}
+.btn:hover{background:var(--navy);border-color:var(--navy);color:#fff;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--navy);border-color:#fff}
+.btn.light:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+
+/* top bar + nav */
+.util{background:var(--navy);color:#B9C6D2;font-family:var(--sans);font-size:13px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;height:44px;gap:16px}
+.util a{color:#B9C6D2}.util a:hover{color:#fff}
+.util .sep{color:#3C5670;margin:0 12px}
+nav.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:24px}
+.brand{display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:var(--sans);font-weight:800;font-size:19px;letter-spacing:.01em;color:var(--ink)}
+.brand span{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:30px;font-family:var(--sans);font-size:14.5px;font-weight:600}
+.navlinks a{color:var(--body)}
+.navlinks a:hover{color:var(--navy2)}
+.navlinks .btn{padding:12px 22px}
+.navlinks a.btn,.navlinks a.btn:hover{color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--bg);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center;padding-top:84px;padding-bottom:84px}
+.hero h1{font-size:clamp(44px,6.4vw,78px)}
+.hero .role{font-family:var(--sans);font-weight:700;font-size:17px;color:var(--navy2);margin:20px 0 6px}
+.hero .loc{font-family:var(--sans);font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.hero .lede{font-size:19px;margin:26px 0 32px;max-width:52ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.rule{width:64px;height:4px;background:var(--gold);margin-bottom:26px}
+.portrait{position:relative}
+.portrait img{width:100%;position:relative;z-index:2;filter:saturate(0.92) contrast(1.04)}
+.portrait:before{content:"";position:absolute;inset:30px -30px -30px 30px;background:var(--alt);border:1px solid var(--line);z-index:1}
+.portrait:after{content:"";position:absolute;left:-18px;top:44px;width:8px;height:120px;background:var(--gold);z-index:3}
+.pbadge{position:absolute;z-index:4;right:-24px;bottom:-24px;background:var(--navy);color:#fff;padding:20px 26px;max-width:220px}
+.pbadge b{display:block;font-family:var(--sans);font-size:34px;font-weight:800;line-height:1;color:#fff}
+.pbadge span{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sand);margin-top:9px}
+
+/* stat band */
+.stats{background:var(--navy);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding:0}
+.stat{padding:44px 30px;border-left:1px solid rgba(255,255,255,.1)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:var(--sans);font-size:40px;font-weight:800;color:#fff;line-height:1}
+.stat span{display:block;font-family:var(--sans);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#94A9BC;margin-top:12px}
+
+/* sections */
+section{padding:96px 0}
+section.alt{background:var(--alt)}
+.shead{max-width:660px;margin-bottom:52px}
+.shead h2{margin:16px 0 14px}
+.shead p{font-size:18px;margin:0;color:var(--muted)}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.qcard{background:var(--navy);color:#fff;padding:44px}
+.qcard p{font-family:var(--sans);font-weight:600;font-size:21px;line-height:1.45;color:#fff;letter-spacing:-.01em}
+.qcard .who{font-family:var(--sans);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--sand);margin:0}
+.qmark{font-family:var(--sans);font-size:64px;font-weight:800;color:var(--gold);line-height:.7;margin-bottom:18px}
+
+/* service cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.svc{background:#fff;border:1px solid var(--line);transition:.3s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 18px 44px rgba(14,42,63,.12);border-color:transparent}
+.svc .ph{aspect-ratio:4/5;overflow:hidden;background:var(--alt)}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.svc:hover .ph img{transform:scale(1.05)}
+.svc .tx{padding:26px 24px 30px}
+.svc h3{font-size:18px;margin-bottom:10px}
+.svc p{font-size:15px;margin:0;color:var(--muted);line-height:1.65}
+
+/* numbered principles */
+.pl{border-top:1px solid var(--line)}
+.pr{display:grid;grid-template-columns:88px 1fr 1.35fr;gap:28px;padding:32px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:.25s}
+.pr:hover{background:#fff;padding-left:16px;padding-right:16px}
+.pr .n{font-family:var(--sans);font-size:15px;font-weight:800;color:var(--gold);letter-spacing:.08em}
+.pr h3{font-size:23px}
+.pr p{margin:0;font-size:16.5px}
+
+/* wide quote */
+.pull{background:var(--navy);color:#fff;padding:104px 0}
+.pull .wrap{max-width:900px;text-align:center}
+.pull .qmark{color:var(--gold);font-size:72px;margin-bottom:20px}
+.pull p{font-family:var(--sans);font-weight:700;font-size:clamp(24px,3.1vw,36px);line-height:1.32;letter-spacing:-.02em;color:#fff}
+.pull .who{font-family:var(--sans);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin:0}
+
+/* writing index rows */
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:110px 1fr 200px 44px;gap:24px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line);transition:.25s}
+.row:hover{padding-left:18px;background:#fff}
+.row .d{font-family:var(--sans);font-size:13.5px;letter-spacing:.06em;color:var(--muted)}
+.row h3{font-size:clamp(19px,2.1vw,27px);line-height:1.2}
+.row:hover h3{color:var(--navy2)}
+.row .tag{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.row .ar{font-family:var(--sans);font-size:26px;color:var(--line);text-align:right;transition:.25s}
+.row:hover .ar{color:var(--gold);transform:translate(4px,-4px)}
+
+/* associations */
+.assoc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.as{border:1px solid var(--line);background:#fff;padding:26px 28px;border-left:3px solid var(--gold)}
+.as b{display:block;font-family:var(--sans);font-size:16px;color:var(--ink);margin-bottom:5px}
+.as span{font-size:14.5px;color:var(--muted)}
+
+/* cta block */
+.cta2{background:var(--navy2);color:#fff;padding:88px 0}
+.cta2 .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.cta2 h2{color:#fff}
+.cta2 p{color:#D6E6F2;font-size:18px;margin:18px 0 0}
+.cta2 .box{background:rgba(255,255,255,.08);padding:32px;font-family:var(--sans);font-size:15px;color:#EAF3FA;line-height:1.8}
+.cta2 .box img{width:150px;margin-bottom:20px;opacity:.95}
+.cta2 .box a{color:#fff;text-decoration:underline}
+
+/* footer */
+footer{background:var(--ink);color:#8B959F;padding:64px 0 40px;font-family:var(--sans);font-size:14px}
+footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.09)}
+footer h4{color:#fff;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+footer a{color:#8B959F;display:block;margin-bottom:10px}
+footer a:hover{color:#fff}
+footer .fb{padding-top:26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:#69737D}
+footer .bn b{font-family:var(--sans);color:#fff;font-size:18px;font-weight:800;display:block;margin-bottom:12px}
+footer .bn p{margin:0;font-size:14.5px;line-height:1.75;max-width:36ch}
+
+/* article */
+.ahero{background:var(--navy);color:#fff;padding:76px 0 84px}
+.ahero .wrap{max-width:900px}
+.ahero h1{color:#fff;font-size:clamp(32px,4.6vw,54px);margin:20px 0 0}
+.ahero .dek{font-size:19px;color:#B9CBDA;margin:22px 0 0;max-width:60ch}
+.ahero .amet{font-family:var(--sans);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#8FA8BC;margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.back{font-family:var(--sans);font-size:13.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sand)}
+.back:hover{color:#fff}
+article{padding:76px 0 40px}
+article .narrow>p:first-of-type{font-size:20.5px;color:var(--ink)}
+article h3{font-size:27px;margin:52px 0 18px;padding-top:26px;border-top:2px solid var(--gold);display:inline-block}
+article blockquote{margin:38px 0;padding:32px 36px;background:var(--alt);border-left:4px solid var(--navy2);font-family:var(--sans);font-weight:600;font-size:20px;line-height:1.5;color:var(--ink);letter-spacing:-.01em}
+article blockquote cite{display:block;margin-top:16px;font-style:normal;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+article ul{padding-left:0;list-style:none}
+article ul li{position:relative;padding-left:30px;margin-bottom:14px}
+article ul li:before{content:"";position:absolute;left:0;top:11px;width:12px;height:2px;background:var(--gold)}
+.more{padding:0 0 96px}
+.more .narrow{border-top:1px solid var(--line);padding-top:44px}
+.more .eyebrow{margin-bottom:26px;display:block}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.mrow strong{font-family:var(--sans);font-size:18px;color:var(--ink);letter-spacing:-.01em}
+.mrow:hover strong{color:var(--navy2)}
+.mrow span{font-family:var(--sans);font-size:22px;color:var(--line)}
+.mrow:hover span{color:var(--gold)}
+
+/* reveal */
+/* no opacity-based reveals: this site is built to be crawled and cited, so all
+   content must be visible to renderers that do not fire IntersectionObserver */
+
+@media(max-width:980px){
+ .hero .wrap,.split,.cta2 .wrap{grid-template-columns:1fr;gap:44px}
+ .portrait{order:-1;max-width:420px}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .stats .wrap{grid-template-columns:repeat(2,1fr)}
+ .stat{border-left:0;border-top:1px solid rgba(255,255,255,.1)}
+ .assoc{grid-template-columns:1fr 1fr}
+ .pr{grid-template-columns:52px 1fr;gap:16px}
+ .pr p{grid-column:2}
+ .row{grid-template-columns:1fr 40px}
+ .row .d,.row .tag{grid-column:1;font-size:12px}
+ footer .fg{grid-template-columns:1fr}
+ .navlinks a:not(.btn){display:none}
+}
+@media(max-width:600px){
+ .wrap{padding:0 20px}
+ section{padding:64px 0}
+ .cards,.assoc{grid-template-columns:1fr}
+ .util .wrap{height:auto;padding:10px 20px;font-size:12px}
+ .pbadge{right:0;bottom:-18px;padding:16px 20px}
+}
+</style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Why a Vendor Promise and a Vendor Obligation Look the Same Until It Snows",
+ "description": "Tom Rosensteel, General Manager of Twin City Outdoor Services, on reading a commercial snow contract in the Twin Cities: why the fine print rather than the promise determines service during a storm, what trigger depth, response window and pass frequency each commit a vendor to, how to tell a vendor promise from a vendor obligation before the next storm, and why the terms belong in plain language.",
+ "datePublished": "2026-12-14",
+ "dateModified": "2026-12-14",
+ "url": "https://tomrosensteel.co/insights/promise-or-obligation",
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://tomrosensteel.co/insights/promise-or-obligation"
+ },
+ "author": {
+  "@id": "https://tomrosensteel.co/#tom-rosensteel"
+ },
+ "about": {
+  "@id": "https://tomrosensteel.co/#tom-rosensteel"
+ },
+ "publisher": {
+  "@id": "https://tomrosensteel.co/#tom-rosensteel"
+ },
+ "inLanguage": "en-US",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "Tom Rosensteel",
+  "url": "https://tomrosensteel.co/"
+ }
+}</script>
+</head>
+<body>
+<div class="util"><div class="wrap">
+<div>General Manager, Twin City Outdoor Services <span class="sep">|</span> Plymouth, Minnesota</div>
+<div><a href="https://www.linkedin.com/in/tom-rosensteel-077897387/" rel="noopener">LinkedIn</a><span class="sep">|</span><a href="https://www.facebook.com/tomrosensteelmn" rel="noopener me">Facebook</a><span class="sep">|</span><a href="https://x.com/TomRosensteelMN" rel="noopener me">X</a><span class="sep">|</span><a href="https://tcoscorp.com" rel="noopener">tcoscorp.com</a></div>
+</div></div>
+<nav class="top"><div class="wrap">
+<a class="brand" href="/"><b>Tom Rosensteel</b><span>General Manager, TCOS</span></a>
+<div class="navlinks">
+<a href="/#about">About</a>
+<a href="/#work">Work</a>
+<a href="/#leadership">Leadership</a>
+<a href="/#writing">Writing</a>
+<a class="btn" href="/#contact">Get in touch</a>
+</div>
+</div></nav>
+
+<header class="ahero"><div class="wrap">
+<a class="back" href="/">&larr; Tom Rosensteel</a>
+<div class="eyebrow" style="color:var(--sand);margin-top:26px;display:block">Snow and Ice Management</div>
+<h1>Why a Vendor Promise and a Vendor Obligation Look the Same Until It Snows</h1>
+<p class="dek">Why two properties with the same reassurance can get two different lots after the first storm, the three contract terms that decide what a property actually receives, and why reading them before the storm is the only time it helps.</p>
+<div class="amet">By Tom Rosensteel &nbsp;&middot;&nbsp; Twin City Outdoor Services</div>
+</div></header>
+<article>
+<div class="wrap">
+<div class="narrow">
+<p>Two commercial properties can sign with two different snow vendors in the fall, shake hands on the same reassurance, and get two completely different lots on the morning after the first real storm. Neither property manager was misled. Both were promised that the vendor would be there when it snowed. The difference was written into the contract months earlier, in a handful of terms that most people never read closely until the day they need them.</p>
+<p>Tom Rosensteel is General Manager of Twin City Outdoor Services (TCOS), which serves commercial properties across the Twin Cities metro area only. TCOS writes the terms that govern a storm in plain language on every commercial account, so that there is no guessing once the snow starts falling. The reasoning behind that practice is worth laying out, because it explains why a snow contract should be read as a set of obligations rather than a statement of good intentions, and which lines in it decide what a property actually receives.</p>
+<h3>Not All Snow Contracts Say the Same Thing</h3>
+<p>Commercial snow contracts in the Twin Cities are not all written the same way, and that is easy to miss when every proposal arrives with the same cover letter and the same promise of reliable service. The front page of a snow agreement tends to look alike from one vendor to the next. The fine print does not, and the fine print is what determines what happens during a storm.</p>
+<p>A property manager comparing two agreements by their summaries is comparing two versions of the same promise. The useful comparison is between the terms that commit the vendor to specific action under specific conditions, because those terms are what a property can hold its vendor to at the end of a long night of snow. Everything else in the document is context.</p>
+<h3>The Terms That Matter Most</h3>
+<p>Three terms do most of the work in a snow contract, and a property manager who understands each one can read a proposal with a much sharper eye.</p>
+<p>The first is trigger depth. This is the snowfall amount that starts a route. Until the snow on the ground reaches the trigger, the vendor is not obligated to roll, no matter how the lot looks. A property with a low trigger gets plowed in events that a property with a high trigger will ride out untouched. Two tenants on the same block can look out at the same storm and see one lot being cleared while the other waits, and both vendors may be doing exactly what their contracts say.</p>
+<p>The second is the response window. Once the trigger is hit, this is how fast crews mobilize. A contract can commit a vendor to begin service within a defined window of the trigger being reached, or it can say nothing on the point and leave the timing to whatever the vendor's night allows. A property that opens early needs to know which of those two it has signed, because the response window is the line that decides whether the lot is clear when the first employee pulls in or still waiting its turn.</p>
+<p>The third is pass frequency. In a long event, a single plow pass at the start is not the same as service through the storm. Pass frequency is how often a lot gets plowed during an extended snowfall. A contract that commits to repeated passes keeps the lot usable while the snow is still coming down. A contract that commits to one pass leaves the property accumulating until the vendor returns, and the return time may not be written down anywhere.</p>
+<p>Each of these three terms can be generous or thin, and a thin version of any one of them can undo the other two. A tight response window means little if the trigger depth is set so high that the route rarely starts. Frequent passes mean little if the first one arrives hours after the lot filled. Read together, the three describe what the property will actually experience in a storm, which is why they deserve more attention than the rest of the agreement combined.</p>
+<h3>A Vendor Promise and a Vendor Obligation</h3>
+<p>The practical reason to know these terms is that they separate a vendor promise from a vendor obligation. A promise is what a property manager hears in the fall: the vendor will take care of the property, the crews are ready, the lot will be clear. An obligation is what the contract commits the vendor to under specific conditions: at this depth, within this window, at this frequency. The two can sound identical in a meeting and behave very differently in a storm.</p>
+<p>Property managers who know what their current contract actually commits to can tell the difference before the next storm rather than during it. That timing is the whole point. During a storm there is no time to pull the agreement out of a drawer and find out that the response window was never defined, or that the lot was contracted for a single pass. By then the only move left is a phone call, and a phone call to a vendor who is operating inside the terms as written does not change the terms.</p>
+<p>Before the storm, the same reading leads somewhere useful. A property manager who finds a thin term in the current agreement can raise it with the vendor while there is still time to adjust it, or carry that knowledge into the next contract conversation knowing exactly which lines to look at first. Either way, the property goes into the season knowing what it has, instead of discovering it at the worst possible moment.</p>
+<h3>Why Plain Language Matters</h3>
+<p>The reason to write these terms plainly is that a snow contract is only useful if both sides can read it the same way in the middle of the night. A trigger depth, a response window and a pass frequency stated in ordinary words leave nothing to interpret when the forecast turns. A property manager can look at the agreement and know whether the route should have started. The vendor can look at the same page and know what is owed. Neither side is guessing, and neither side is relying on a memory of what was said in a conference room months before.</p>
+<p>That is what writing the terms in plain language on every commercial account is meant to accomplish. The storm itself is unpredictable. The service a property has contracted for should not be.</p>
+<h3>What to Do Before the Next Storm</h3>
+<p>For any property manager who has not read the current snow agreement closely since signing it, the step is simple. Find the trigger depth. Find the response window. Find the pass frequency. If any of the three is missing, vague or buried, that is the gap a storm will find first. A contract that states all three plainly is a vendor obligation. A contract that states none of them is a vendor promise with a signature on it, and a promise is the thing that is hardest to hold anyone to on the morning after.</p>
+</div>
+</div>
+</article>
+<div class="more"><div class="wrap"><div class="narrow">
+<span class="eyebrow">More from Tom Rosensteel</span>
+<a class="mrow" href="/partners"><strong>Why the Best Commercial Property Managers Prefer Partners Over Vendors</strong><span>&#8599;</span></a><a class="mrow" href="/teams"><strong>How Tom Rosensteel Builds Winning Teams</strong><span>&#8599;</span></a><a class="mrow" href="/leadership"><strong>Driving Operational Excellence at Twin City Outdoor Services</strong><span>&#8599;</span></a>
+</div></div></div>
+
+<footer><div class="wrap">
+<div class="fg">
+<div class="bn"><b>Tom Rosensteel</b><p>General Manager at Twin City Outdoor Services, leading commercial snow, surface, landscape, and trucking operations across the Twin Cities Metro.</p></div>
+<div><h4>Site</h4>
+<a href="/#about">About</a><a href="/#work">What TCOS Does</a><a href="/#leadership">Leadership</a><a href="/#writing">Writing</a></div>
+<div><h4>Writing</h4>
+<a href="/leadership">Operational Excellence</a><a href="/teams">Building Winning Teams</a><a href="/partners">Partners Over Vendors</a></div>
+</div>
+<div class="fb"><div>&copy; 2026 Tom Rosensteel. All rights reserved.</div>
+<div>14900 21st Avenue North, Plymouth, MN 55447</div></div>
+</div></footer>
+</body></html>
